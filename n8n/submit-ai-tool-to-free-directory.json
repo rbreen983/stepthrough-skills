@@ -1,0 +1,358 @@
+{
+  "name": "Submit your AI tool to a free directory (Stepthrough)",
+  "nodes": [
+    {
+      "id": "adf6e701-47d0-5412-9428-94ccb45dd5fe",
+      "parameters": {
+        "formTitle": "Submit your AI tool to the free Stepthrough AI tools directory",
+        "formDescription": "Free, hand-reviewed listing at ynteractive.com/content/ai-tools. Stepthrough emails the contact address to review the listing (usually within a day or two); it goes live after you reply. Makers who confirm also get Maker Notes, a weekly email for makers (unsubscribe anytime).",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Tool name",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Website (https://...)",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Contact email",
+              "fieldType": "email",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "One-line description",
+              "fieldType": "textarea",
+              "placeholder": "What it does for someone at work, under 300 characters",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Category",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "LLMs & chat assistants"
+                  },
+                  {
+                    "option": "AI agents & agent builders"
+                  },
+                  {
+                    "option": "Automation & workflows"
+                  },
+                  {
+                    "option": "Email & inbox"
+                  },
+                  {
+                    "option": "Writing & content"
+                  },
+                  {
+                    "option": "Meetings & notes"
+                  },
+                  {
+                    "option": "Sales & CRM"
+                  },
+                  {
+                    "option": "Marketing & social"
+                  },
+                  {
+                    "option": "Customer support & chatbots"
+                  },
+                  {
+                    "option": "Image generation"
+                  },
+                  {
+                    "option": "Video & avatars"
+                  },
+                  {
+                    "option": "Voice & audio"
+                  },
+                  {
+                    "option": "Presentations & docs"
+                  },
+                  {
+                    "option": "Research & search"
+                  },
+                  {
+                    "option": "Data & spreadsheets"
+                  },
+                  {
+                    "option": "Coding & developer"
+                  },
+                  {
+                    "option": "Design & UI"
+                  },
+                  {
+                    "option": "Productivity & tasks"
+                  },
+                  {
+                    "option": "HR & recruiting"
+                  },
+                  {
+                    "option": "Finance & accounting"
+                  },
+                  {
+                    "option": "Legal & contracts"
+                  },
+                  {
+                    "option": "Website & no-code builders"
+                  },
+                  {
+                    "option": "Other"
+                  }
+                ]
+              },
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Your name"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "name": "Tool details",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "5b0d2c1e-7a7e-4b8a-9d55-3f2f4f6c0a11"
+    },
+    {
+      "id": "e027cf79-a155-559f-9112-630d253f9744",
+      "parameters": {
+        "method": "POST",
+        "url": "https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/submit-tool",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ tool_name: $('Tool details').item.json['Tool name'], website_url: $('Tool details').item.json['Website (https://...)'], email: $('Tool details').item.json['Contact email'], description: $('Tool details').item.json['One-line description'], category: $('Tool details').item.json['Category'], contact_name: $('Tool details').item.json['Your name'] || undefined, via: 'n8n template: Submit your AI tool to a free directory', found_us_via: 'stepthrough-skills on GitHub', dry_run: true }) }}",
+        "options": {
+          "response": {
+            "response": {
+              "neverError": true
+            }
+          }
+        }
+      },
+      "name": "Dry run (nothing stored)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 3
+    },
+    {
+      "id": "6aaa2c4e-9c5b-5776-8103-fba9f85fa9ca",
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c1",
+              "leftValue": "={{ $json.ok }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "name": "Valid?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        480,
+        0
+      ]
+    },
+    {
+      "id": "910b378a-b2af-5576-9601-2d0f704f0de9",
+      "parameters": {
+        "method": "POST",
+        "url": "https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/submit-tool",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ tool_name: $('Tool details').item.json['Tool name'], website_url: $('Tool details').item.json['Website (https://...)'], email: $('Tool details').item.json['Contact email'], description: $('Tool details').item.json['One-line description'], category: $('Tool details').item.json['Category'], contact_name: $('Tool details').item.json['Your name'] || undefined, via: 'n8n template: Submit your AI tool to a free directory', found_us_via: 'stepthrough-skills on GitHub' }) }}",
+        "options": {
+          "response": {
+            "response": {
+              "neverError": true
+            }
+          }
+        }
+      },
+      "name": "Submit for real",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        720,
+        -100
+      ],
+      "retryOnFail": true,
+      "maxTries": 3
+    },
+    {
+      "id": "b3604bf9-e577-5381-9058-62db40a6616c",
+      "parameters": {
+        "mode": "manual",
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a1",
+              "name": "result",
+              "type": "string",
+              "value": "={{ $json.status }}: {{ $json.message }}"
+            },
+            {
+              "id": "a2",
+              "name": "submission_id",
+              "type": "string",
+              "value": "={{ $json.submission_id }}"
+            },
+            {
+              "id": "a3",
+              "name": "expected_listing_page",
+              "type": "string",
+              "value": "={{ $json.expected_listing_page }}"
+            },
+            {
+              "id": "a4",
+              "name": "next_step",
+              "type": "string",
+              "value": "Watch the contact inbox (and spam) for Stepthrough's review email and reply to it. The listing goes live only after that reply."
+            }
+          ]
+        },
+        "options": {}
+      },
+      "name": "Result",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        960,
+        -100
+      ]
+    },
+    {
+      "id": "0f84b05d-eaa7-5111-bf7d-f2f554dc43d3",
+      "parameters": {
+        "mode": "manual",
+        "assignments": {
+          "assignments": [
+            {
+              "id": "b1",
+              "name": "error",
+              "type": "string",
+              "value": "={{ $json.error }}"
+            },
+            {
+              "id": "b2",
+              "name": "problems",
+              "type": "string",
+              "value": "={{ ($json.problems || []).join('; ') }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "name": "Fix these fields",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        720,
+        120
+      ]
+    },
+    {
+      "id": "aefeb368-70b4-5fe2-a8ab-00ee60b88d85",
+      "parameters": {
+        "content": "## Submit your AI tool to a free directory\nFill in the form, and this workflow sends a **dry run** to the free Stepthrough AI tools directory API (no key, no account). If the dry run is valid it submits for real.\n\nEvery listing is reviewed by hand. Stepthrough emails the contact address; the listing goes live after you reply. Makers who confirm also get Maker Notes, a weekly email (unsubscribe anytime).\n\nAPI docs: https://ynteractive.com/content/ai-tools/submit-api",
+        "height": 300,
+        "width": 420
+      },
+      "name": "Sticky Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -40,
+        -360
+      ]
+    }
+  ],
+  "connections": {
+    "Tool details": {
+      "main": [
+        [
+          {
+            "node": "Dry run (nothing stored)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dry run (nothing stored)": {
+      "main": [
+        [
+          {
+            "node": "Valid?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Valid?": {
+      "main": [
+        [
+          {
+            "node": "Submit for real",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Fix these fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Submit for real": {
+      "main": [
+        [
+          {
+            "node": "Result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": true
+  }
+}

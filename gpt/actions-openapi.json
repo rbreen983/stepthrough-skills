@@ -1,0 +1,237 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Stepthrough AI tools directory: submit a tool",
+    "version": "1.0.0",
+    "description": "Submit an AI tool to the free, hand-reviewed Stepthrough AI tools directory (https://ynteractive.com/content/ai-tools). No key, no account. Send dry_run first."
+  },
+  "servers": [
+    {
+      "url": "https://jlofvdsritonrhigsqjf.supabase.co/functions/v1"
+    }
+  ],
+  "paths": {
+    "/submit-tool": {
+      "get": {
+        "operationId": "describeSubmitTool",
+        "summary": "Get the field rules and the exact category names",
+        "responses": {
+          "200": {
+            "description": "Field rules and categories",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "operationId": "submitTool",
+        "summary": "Submit an AI tool for a free listing (use dry_run true first)",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Submission"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Result",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Fix these fields",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Submission": {
+        "type": "object",
+        "required": [
+          "tool_name",
+          "website_url",
+          "email",
+          "description"
+        ],
+        "properties": {
+          "tool_name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120,
+            "description": "The tool's name"
+          },
+          "website_url": {
+            "type": "string",
+            "format": "uri",
+            "maxLength": 300,
+            "description": "The tool's official site, starting with https://"
+          },
+          "email": {
+            "type": "string",
+            "format": "email",
+            "maxLength": 254,
+            "description": "Contact email at the maker, or the listing service submitting for them; we reply there"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 300,
+            "description": "One line on what the tool does for someone at work"
+          },
+          "use_case": {
+            "type": "string",
+            "maxLength": 1000,
+            "description": "Optional: a work task you would like the free lesson to teach with this tool"
+          },
+          "category": {
+            "type": "string",
+            "maxLength": 60,
+            "enum": [
+              "LLMs & chat assistants",
+              "AI agents & agent builders",
+              "Automation & workflows",
+              "Email & inbox",
+              "Writing & content",
+              "Meetings & notes",
+              "Sales & CRM",
+              "Marketing & social",
+              "Customer support & chatbots",
+              "Image generation",
+              "Video & avatars",
+              "Voice & audio",
+              "Presentations & docs",
+              "Research & search",
+              "Data & spreadsheets",
+              "Coding & developer",
+              "Design & UI",
+              "Productivity & tasks",
+              "HR & recruiting",
+              "Finance & accounting",
+              "Legal & contracts",
+              "Website & no-code builders",
+              "Other"
+            ],
+            "default": "Other",
+            "description": "One of the directory categories (https://ynteractive.com/content/ai-tools). Pick the job the tool does; default Other"
+          },
+          "contact_name": {
+            "type": "string",
+            "maxLength": 120,
+            "description": "The maker's name"
+          },
+          "via": {
+            "type": "string",
+            "maxLength": 100,
+            "description": "The listing service or AI agent submitting (for example ListingBott, Claude Cowork, ChatGPT agent)"
+          },
+          "found_us_via": {
+            "type": "string",
+            "maxLength": 200,
+            "description": "Optional but please include: where you found this directory (for example Listaify, awesome-ai-directories on GitHub, ChatGPT)"
+          },
+          "dry_run": {
+            "type": "boolean",
+            "description": "true to validate only: nothing is stored and no email is sent. The answer has status valid and would_store"
+          }
+        }
+      },
+      "Result": {
+        "type": "object",
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "received",
+              "duplicate",
+              "valid"
+            ]
+          },
+          "message": {
+            "type": "string"
+          },
+          "dry_run": {
+            "type": "boolean"
+          },
+          "next": {
+            "type": "string",
+            "format": "uri"
+          },
+          "submission_id": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Our id for a stored submission (status received). Use it with the email to check status."
+          },
+          "review": {
+            "type": "string",
+            "description": "What happens next: we review by hand and email the contact, usually within a day or two; the free listing goes live after the maker replies to that email."
+          },
+          "expected_listing_page": {
+            "type": "string",
+            "format": "uri",
+            "description": "The directory page the tool would be listed on (its category page)."
+          },
+          "check_status": {
+            "type": "string",
+            "description": "How to check status later (the MCP server tool check_status)."
+          }
+        }
+      },
+      "Error": {
+        "type": "object",
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "const": false
+          },
+          "error": {
+            "type": "string"
+          },
+          "problems": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "docs": {
+            "type": "string"
+          },
+          "fields": {
+            "type": "object",
+            "description": "The field rules (on 422)",
+            "additionalProperties": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

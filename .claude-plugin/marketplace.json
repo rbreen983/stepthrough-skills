@@ -1,0 +1,25 @@
+{
+  "name": "stepthrough-skills",
+  "owner": {
+    "name": "Robert Breen",
+    "email": "rbreen@ynteractive.com"
+  },
+  "metadata": {
+    "description": "Free agent skills from Stepthrough (ynteractive.com) for launching and listing AI tools.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "launch-my-ai-tool",
+      "source": "./plugins/launch-my-ai-tool",
+      "description": "Free launch checklist for an AI tool: write a clear one-liner, pick a category, submit to the free hand-reviewed Stepthrough AI tools directory via its public API (dry run first), plus honest launch tips.",
+      "version": "1.0.0",
+      "author": { "name": "Robert Breen" },
+      "homepage": "https://github.com/rbreen983/stepthrough-skills",
+      "repository": "https://github.com/rbreen983/stepthrough-skills",
+      "license": "MIT",
+      "keywords": ["launch", "marketing", "directory", "ai-tools", "saas", "submission"],
+      "category": "productivity"
+    }
+  ]
+}
