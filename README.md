@@ -5,19 +5,20 @@ Free, MIT-licensed agent skills and templates for makers. Two plugins:
 - **launch-my-ai-tool**: walks a maker through launching an AI tool or SaaS product: write a clear one-liner, pick a
   category, submit to the free, hand-reviewed [Stepthrough AI tools directory](https://ynteractive.com/content/ai-tools)
   through its public API (dry run first), and follow an honest, free launch plan.
-- **maker-launch-kit**: three skills for makers of any app (AI, SaaS, mobile, dev tools), backed by the free
+- **maker-launch-kit**: four skills for makers of any app (AI, SaaS, mobile, dev tools), backed by the free
   [Stepthrough maker-resources API](https://ynteractive.com/tools) (no key): hand-checked, dated lists of launch
   directories, grants, cloud credits, perks, accelerators, communities, newsletters and awesome lists.
 
 ## maker-launch-kit skills
 
-| Skill | Use it when someone asks... | API types it uses |
+| Skill | Use it when someone asks... | API it uses |
 | --- | --- | --- |
 | [launch-checklist](plugins/maker-launch-kit/skills/launch-checklist/SKILL.md) | where to launch or submit their app, or for a launch plan | `launch-directories`, `communities`, `newsletters-podcasts` |
 | [find-startup-grants-and-credits](plugins/maker-launch-kit/skills/find-startup-grants-and-credits/SKILL.md) | about grants, free cloud or AI credits, startup perks or accelerators | `grants`, `cloud-credits`, `startup-perks`, `accelerators` |
 | [find-awesome-lists-for-my-tool](plugins/maker-launch-kit/skills/find-awesome-lists-for-my-tool/SKILL.md) | how to get their project into GitHub awesome lists | `awesome-lists` |
+| [write-listing-copy](plugins/maker-launch-kit/skills/write-listing-copy/SKILL.md) | for a one-liner, short description or tags to list their app | listing-copy generator (`generate_listing_copy`) |
 
-Each skill shows the top matches from the API for free, with no email. If the maker wants the full list, the skill asks
+The three list skills show the top matches from the API for free, with no email. The listing-copy skill always needs the maker's email, because the generator emails the full pack; it asks first and offers results only, without the newsletter. If the maker wants the full list, the skill asks
 first and says plainly that Stepthrough will email the full list (CSV + checklist) and add the address to **Maker
 Notes**, a free weekly email with tips for makers; unsubscribe anytime. It sends the maker's email only after they say
 yes. The skills never submit, post, star or open pull requests for the maker without their OK.

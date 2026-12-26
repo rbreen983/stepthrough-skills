@@ -1,10 +1,22 @@
 {
   "name": "maker-launch-kit",
-  "version": "1.0.0",
-  "description": "Free, hand-checked lists for makers of any app: where to submit it, grants, cloud credits, startup perks, accelerators, communities, newsletters, awesome lists and more, from the Stepthrough maker-resources API (no key).",
-  "author": { "name": "Robert Breen", "email": "rbreen@ynteractive.com" },
+  "version": "1.1.0",
+  "description": "Free tools for makers of any app from Stepthrough (no key): hand-checked lists of where to submit it, grants, cloud credits, startup perks, accelerators, communities, newsletters and awesome lists, plus listing copy written from your homepage.",
+  "author": {
+    "name": "Robert Breen",
+    "email": "rbreen@ynteractive.com"
+  },
   "homepage": "https://github.com/rbreen983/stepthrough-skills",
   "repository": "https://github.com/rbreen983/stepthrough-skills",
   "license": "MIT",
-  "keywords": ["launch", "startup", "grants", "cloud-credits", "directories", "awesome-lists", "makers", "indie-hackers"]
+  "keywords": [
+    "launch",
+    "startup",
+    "grants",
+    "cloud-credits",
+    "directories",
+    "awesome-lists",
+    "makers",
+    "indie-hackers"
+  ]
 }
