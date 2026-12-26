@@ -5,8 +5,8 @@
     "email": "rbreen@ynteractive.com"
   },
   "metadata": {
-    "description": "Free agent skills from Stepthrough (ynteractive.com) for launching and listing AI tools.",
-    "version": "1.0.0"
+    "description": "Free agent skills from Stepthrough (ynteractive.com) for launching apps: listing an AI tool, launch checklists, grants and credits, and awesome lists.",
+    "version": "1.1.0"
   },
   "plugins": [
     {
@@ -14,11 +14,42 @@
       "source": "./plugins/launch-my-ai-tool",
       "description": "Free launch checklist for an AI tool: write a clear one-liner, pick a category, submit to the free hand-reviewed Stepthrough AI tools directory via its public API (dry run first), plus honest launch tips.",
       "version": "1.0.0",
-      "author": { "name": "Robert Breen" },
+      "author": {
+        "name": "Robert Breen"
+      },
       "homepage": "https://github.com/rbreen983/stepthrough-skills",
       "repository": "https://github.com/rbreen983/stepthrough-skills",
       "license": "MIT",
-      "keywords": ["launch", "marketing", "directory", "ai-tools", "saas", "submission"],
+      "keywords": [
+        "launch",
+        "marketing",
+        "directory",
+        "ai-tools",
+        "saas",
+        "submission"
+      ],
+      "category": "productivity"
+    },
+    {
+      "name": "maker-launch-kit",
+      "source": "./plugins/maker-launch-kit",
+      "description": "Free, hand-checked lists for makers of any app from the Stepthrough maker-resources API (no key): a launch checklist (where to submit, communities, newsletters and podcasts), startup grants and cloud credits, perks and accelerators, and GitHub awesome lists that fit your tool.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Robert Breen"
+      },
+      "homepage": "https://github.com/rbreen983/stepthrough-skills",
+      "repository": "https://github.com/rbreen983/stepthrough-skills",
+      "license": "MIT",
+      "keywords": [
+        "launch",
+        "startup",
+        "grants",
+        "cloud-credits",
+        "directories",
+        "awesome-lists",
+        "makers"
+      ],
       "category": "productivity"
     }
   ]

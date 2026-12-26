@@ -1,9 +1,33 @@
-# Stepthrough skills: launch my AI tool
+# Stepthrough skills: launch your app
 
-Free, MIT-licensed agent skills and templates that walk a maker through launching an AI tool or SaaS product:
-write a clear one-liner, pick a category, submit to the free, hand-reviewed
-[Stepthrough AI tools directory](https://ynteractive.com/content/ai-tools) through its public API (dry run first),
-and follow an honest, free launch plan.
+Free, MIT-licensed agent skills and templates for makers. Two plugins:
+
+- **launch-my-ai-tool**: walks a maker through launching an AI tool or SaaS product: write a clear one-liner, pick a
+  category, submit to the free, hand-reviewed [Stepthrough AI tools directory](https://ynteractive.com/content/ai-tools)
+  through its public API (dry run first), and follow an honest, free launch plan.
+- **maker-launch-kit**: three skills for makers of any app (AI, SaaS, mobile, dev tools), backed by the free
+  [Stepthrough maker-resources API](https://ynteractive.com/tools) (no key): hand-checked, dated lists of launch
+  directories, grants, cloud credits, perks, accelerators, communities, newsletters and awesome lists.
+
+## maker-launch-kit skills
+
+| Skill | Use it when someone asks... | API types it uses |
+| --- | --- | --- |
+| [launch-checklist](plugins/maker-launch-kit/skills/launch-checklist/SKILL.md) | where to launch or submit their app, or for a launch plan | `launch-directories`, `communities`, `newsletters-podcasts` |
+| [find-startup-grants-and-credits](plugins/maker-launch-kit/skills/find-startup-grants-and-credits/SKILL.md) | about grants, free cloud or AI credits, startup perks or accelerators | `grants`, `cloud-credits`, `startup-perks`, `accelerators` |
+| [find-awesome-lists-for-my-tool](plugins/maker-launch-kit/skills/find-awesome-lists-for-my-tool/SKILL.md) | how to get their project into GitHub awesome lists | `awesome-lists` |
+
+Each skill shows the top matches from the API for free, with no email. If the maker wants the full list, the skill asks
+first and says plainly that Stepthrough will email the full list (CSV + checklist) and add the address to **Maker
+Notes**, a free weekly email with tips for makers; unsubscribe anytime. It sends the maker's email only after they say
+yes. The skills never submit, post, star or open pull requests for the maker without their OK.
+
+The API: `GET https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/list-maker-resources?type=grants&app_type=ai`
+(all types and live counts: `.../list-maker-resources/types`). The same data is the MCP tool `find_maker_resources`
+on the [Stepthrough MCP server](https://github.com/rbreen983/stepthrough-mcp). Browsable pages:
+[ynteractive.com/tools](https://ynteractive.com/tools).
+
+## launch-my-ai-tool
 
 The same checklist ships in every format agents read:
 
@@ -49,18 +73,20 @@ npx skills add rbreen983/stepthrough-skills
 ```
 /plugin marketplace add rbreen983/stepthrough-skills
 /plugin install launch-my-ai-tool@stepthrough-skills
+/plugin install maker-launch-kit@stepthrough-skills
 ```
 
-The plugin also adds the Stepthrough MCP server (no key) so Claude can call `submit_tool`, `check_status` and
-`list_categories` directly.
+Each plugin also adds the Stepthrough MCP server (no key) so Claude can call its tools (`submit_tool`, `check_status`,
+`list_categories`, `find_maker_resources`, `find_launch_directories`) directly.
 
 ### Claude Code (skill only)
 
-Copy `plugins/launch-my-ai-tool/skills/promote-my-ai-tool/` into `~/.claude/skills/` (or `.claude/skills/` in a project).
+Copy any skill folder (for example `plugins/launch-my-ai-tool/skills/promote-my-ai-tool/` or
+`plugins/maker-launch-kit/skills/launch-checklist/`) into `~/.claude/skills/` (or `.claude/skills/` in a project).
 
 ### Claude.ai / Claude Desktop
 
-Zip the `promote-my-ai-tool` folder and upload it under Settings > Capabilities > Skills.
+Zip a skill folder (for example `promote-my-ai-tool` or `find-startup-grants-and-credits`) and upload it under Settings > Capabilities > Skills.
 
 ### Codex
 
@@ -76,9 +102,10 @@ Copy the `.mdc` file into `.cursor/rules/`, or the Windsurf file into `.windsurf
 Workflows > Import from File > `n8n/submit-ai-tool-to-free-directory.json`. It uses only a Form Trigger and HTTP
 Request nodes, with no credentials.
 
-## The API
+## The APIs
 
-- `POST https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/submit-tool` (JSON; no key, no account, no CAPTCHA)
+- Maker resources: `GET|POST https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/list-maker-resources` (no key)
+- Submit an AI tool: `POST https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/submit-tool` (JSON; no key, no account, no CAPTCHA)
 - OpenAPI: https://ynteractive.com/openapi.json
 - Docs: https://ynteractive.com/content/ai-tools/submit-api
 - MCP server: https://github.com/rbreen983/stepthrough-mcp
