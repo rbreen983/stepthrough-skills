@@ -5,15 +5,40 @@
     "email": "rbreen@ynteractive.com"
   },
   "metadata": {
-    "description": "Free agent skills from Stepthrough (ynteractive.com) for launching apps: listing an AI tool, launch checklists, grants and credits, and awesome lists.",
-    "version": "1.2.0"
+    "description": "Free plugins from Stepthrough (ynteractive.com) for app makers: the Makers Hub (everything in one install), listing an AI tool, launch checklists, grants and credits, and awesome lists.",
+    "version": "1.3.0"
   },
   "plugins": [
     {
+      "name": "stepthrough-makers-hub",
+      "source": "./plugins/stepthrough-makers-hub",
+      "description": "Everything Stepthrough offers app makers in one free install (no key): submit an AI tool or SaaS to free Stepthrough directories (submissions are checked before listing), a dated launch-week plan, where to list, grants and cloud credits, awesome lists, listing copy, an AI-visibility check and alternatives. Two remote MCP servers, five skills, six slash commands.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Robert Breen"
+      },
+      "homepage": "https://ynteractive.com/tools/claude-plugin",
+      "repository": "https://github.com/rbreen983/stepthrough-skills",
+      "license": "MIT",
+      "keywords": [
+        "makers",
+        "launch",
+        "directories",
+        "submit",
+        "ai-tools",
+        "saas",
+        "grants",
+        "cloud-credits",
+        "awesome-lists",
+        "mcp"
+      ],
+      "category": "productivity"
+    },
+    {
       "name": "launch-my-ai-tool",
       "source": "./plugins/launch-my-ai-tool",
-      "description": "Free launch checklist for an AI tool: write a clear one-liner, pick a category, submit to the free hand-reviewed Stepthrough AI tools directory via its public API (dry run first), plus honest launch tips.",
-      "version": "1.0.0",
+      "description": "Free launch checklist for an AI tool: write a clear one-liner, pick a category, submit to the free Stepthrough AI tools directory (submissions are checked before listing) via its public API (dry run first), plus honest launch tips.",
+      "version": "1.0.1",
       "author": {
         "name": "Robert Breen"
       },
@@ -33,8 +58,8 @@
     {
       "name": "maker-launch-kit",
       "source": "./plugins/maker-launch-kit",
-      "description": "Free, hand-checked lists for makers of any app from the Stepthrough maker-resources API (no key): a launch checklist (where to submit, communities, newsletters and podcasts), startup grants and cloud credits, perks and accelerators, GitHub awesome lists that fit your tool, and listing copy written from your homepage.",
-      "version": "1.1.0",
+      "description": "Free, checked and dated lists for makers of any app from the Stepthrough maker-resources API (no key): a launch checklist (where to submit, communities, newsletters and podcasts), startup grants and cloud credits, perks and accelerators, GitHub awesome lists that fit your tool, and listing copy written from your homepage.",
+      "version": "1.1.1",
       "author": {
         "name": "Robert Breen"
       },

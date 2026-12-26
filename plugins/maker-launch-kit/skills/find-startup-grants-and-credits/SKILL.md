@@ -1,13 +1,13 @@
 ---
 name: find-startup-grants-and-credits
-description: Find free money and free infrastructure for a maker or early startup. Use when someone asks about startup grants, non-dilutive funding, free cloud or AI credits (AWS, Google Cloud, Azure, OpenAI and others), startup perks and discounts, or accelerators and incubators. Pulls hand-checked, dated entries from the free Stepthrough maker-resources API (no key), filters them to the maker's app type and region, and shows deadlines and eligibility. Never invents amounts or deadlines.
+description: Find free money and free infrastructure for a maker or early startup. Use when someone asks about startup grants, non-dilutive funding, free cloud or AI credits (AWS, Google Cloud, Azure, OpenAI and others), startup perks and discounts, or accelerators and incubators. Pulls checked and dated entries from the free Stepthrough maker-resources API (no key), filters them to the maker's app type and region, and shows deadlines and eligibility. Never invents amounts or deadlines.
 license: MIT
 ---
 
 # Find startup grants and credits
 
 Use this skill when a maker asks where to get grants, free cloud or AI credits, startup perks, or a place in an
-accelerator. The data comes from the free Stepthrough maker-resources API: every entry was checked by hand and carries
+accelerator. The data comes from the free Stepthrough maker-resources API: every entry is checked and dated: it carries
 a `last_verified` date. No key, no account.
 
 Never invent a program, an amount or a deadline. Show only what the API returns, and tell the maker to confirm the
@@ -55,7 +55,7 @@ deadline, region, eligibility. Then:
 
 - Put programs with a deadline in the next 30 days first and say so.
 - Point out anything the maker clearly does not qualify for (wrong country, wrong stage) instead of hiding it.
-- Remind them: "Checked by hand on <last_verified>. Confirm the terms on the program's page before you apply."
+- Remind them: "Last checked on <last_verified>. Confirm the terms on the program's page before you apply."
 
 ## Step 4: Offer the full list by email (only with a yes)
 

@@ -1,13 +1,13 @@
 ---
 name: launch-checklist
-description: Build a launch checklist for any app (AI tool, SaaS, mobile app, dev tool or other). Use when someone asks where to launch or submit their app, how to get first users, which directories, communities, newsletters or podcasts to pitch, or for a launch plan. Pulls hand-checked launch directories (cost, dofollow, Ahrefs DR, API submission), maker communities with their self-promotion rules, and newsletters and podcasts that feature tools from the free Stepthrough maker-resources API (no key). No spam, no paid placements, nothing posted for the maker.
+description: Build a launch checklist for any app (AI tool, SaaS, mobile app, dev tool or other). Use when someone asks where to launch or submit their app, how to get first users, which directories, communities, newsletters or podcasts to pitch, or for a launch plan. Pulls checked and dated launch directories (cost, dofollow, Ahrefs DR, API submission), maker communities with their self-promotion rules, and newsletters and podcasts that feature tools from the free Stepthrough maker-resources API (no key). No spam, no paid placements, nothing posted for the maker.
 license: MIT
 ---
 
 # Launch checklist: where to submit, post and pitch
 
 Use this skill when a maker wants to launch an app and asks where to submit it, where to post it, or who might feature
-it. The lists come from the free Stepthrough maker-resources API: every entry was checked by hand and carries a
+it. The lists come from the free Stepthrough maker-resources API: every entry is checked and dated: it carries a
 `last_verified` date. No key, no account.
 
 Do not submit, post, sign up or message anyone on the maker's behalf unless they ask you to and approve each one.

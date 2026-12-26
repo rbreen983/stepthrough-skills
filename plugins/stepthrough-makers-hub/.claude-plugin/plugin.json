@@ -1,0 +1,27 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "stepthrough-makers-hub",
+  "version": "1.0.0",
+  "description": "Everything Stepthrough offers app makers in one free install (no key): submit your AI tool or SaaS to free Stepthrough directories (submissions are checked before listing), a dated launch-week plan, where to list, grants and cloud credits, awesome lists, listing copy, an AI-visibility check and alternatives. Two remote MCP servers, five skills and six slash commands.",
+  "author": {
+    "name": "Robert Breen",
+    "email": "rbreen@ynteractive.com",
+    "url": "https://ynteractive.com"
+  },
+  "homepage": "https://ynteractive.com/tools/claude-plugin",
+  "repository": "https://github.com/rbreen983/stepthrough-skills",
+  "license": "MIT",
+  "keywords": [
+    "makers",
+    "launch",
+    "directories",
+    "submit",
+    "ai-tools",
+    "saas",
+    "grants",
+    "cloud-credits",
+    "awesome-lists",
+    "llms-txt",
+    "mcp"
+  ]
+}

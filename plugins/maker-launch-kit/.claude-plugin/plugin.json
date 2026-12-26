@@ -1,7 +1,7 @@
 {
   "name": "maker-launch-kit",
-  "version": "1.1.0",
-  "description": "Free tools for makers of any app from Stepthrough (no key): hand-checked lists of where to submit it, grants, cloud credits, startup perks, accelerators, communities, newsletters and awesome lists, plus listing copy written from your homepage.",
+  "version": "1.1.1",
+  "description": "Free tools for makers of any app from Stepthrough (no key): checked and dated lists of where to submit it, grants, cloud credits, startup perks, accelerators, communities, newsletters and awesome lists, plus listing copy written from your homepage.",
   "author": {
     "name": "Robert Breen",
     "email": "rbreen@ynteractive.com"

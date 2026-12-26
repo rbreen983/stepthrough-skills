@@ -1,12 +1,57 @@
 # Stepthrough skills: launch your app
 
-Free, MIT-licensed agent skills and templates for makers. Two plugins:
+Free, MIT-licensed agent plugins, skills and templates for app makers. No key, no account.
+
+## Stepthrough Makers Hub (one install, everything)
+
+```
+/plugin marketplace add rbreen983/stepthrough-skills
+/plugin install stepthrough-makers-hub@stepthrough-skills
+```
+
+One Claude Code plugin with everything Stepthrough offers makers. Page: [ynteractive.com/tools/claude-plugin](https://ynteractive.com/tools/claude-plugin).
+
+**Two remote MCP servers** (Streamable HTTP, no key), added automatically:
+
+| Server | URL | Tools |
+| --- | --- | --- |
+| `stepthrough` | `https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp` | `submit_tool`, `check_status`, `list_categories`, `find_launch_directories`, `find_maker_resources`, `plan_launch_week`, `find_alternatives`, `generate_listing_copy`, `generate_llms_txt`, `ai_tools_stats` |
+| `stepthrough-saas` | `https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/saas-mcp` | `submit_saas`, `check_status`, `list_categories` |
+
+**Six slash commands** (also available as `/stepthrough-makers-hub:<name>`):
+
+| Command | What it does |
+| --- | --- |
+| `/submit-my-tool [url]` | Submit an AI tool or SaaS to the free Stepthrough directories (dry run first, then only with your yes) |
+| `/launch-plan [date] [type]` | A dated day-by-day launch plan from 14 days before to 7 days after launch |
+| `/where-to-list [type]` | Checked and dated launch directories, communities, newsletters and awesome lists that fit your app |
+| `/find-grants [type] [region]` | Grants, free cloud and AI credits, startup perks and accelerators |
+| `/check-ai-visibility [url]` | llms.txt, robots.txt (AI crawlers), sitemap and JSON-LD check, plus the optional free scored report |
+| `/find-alternatives <tool>` | Alternatives to any tool from the Stepthrough AI tools directory |
+
+**Five skills** Claude uses on its own when they fit: `promote-my-ai-tool`, `launch-checklist`,
+`find-startup-grants-and-credits`, `find-awesome-lists-for-my-tool`, `write-listing-copy`.
+
+Nothing is submitted, posted or emailed without the maker's OK. Results that are emailed (full lists, plans, reports)
+also add the address to **Maker Notes**, a free weekly email for makers; the plugin asks first and says so, and
+unsubscribing works anytime. The hub already contains the two smaller plugins below, so install one or the other.
+
+### Other clients
+
+- **Claude Desktop / Claude.ai:** Settings > Connectors > Add custom connector, and paste the `stepthrough` URL above
+  (and the `stepthrough-saas` URL if you want SaaS submissions). Or install the one-click `stepthrough.mcpb` extension
+  from [Releases](https://github.com/rbreen983/stepthrough-skills/releases), if one is attached.
+- **Cursor, Windsurf, VS Code, Codex and other MCP clients:** add a remote (HTTP) MCP server with the URLs above, for
+  example in `.cursor/mcp.json`: `{"mcpServers":{"stepthrough":{"url":"https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp"}}}`.
+- **Claude Code without the plugin:** `claude mcp add --transport http stepthrough https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp`
+
+## The smaller plugins
 
 - **launch-my-ai-tool**: walks a maker through launching an AI tool or SaaS product: write a clear one-liner, pick a
-  category, submit to the free, hand-reviewed [Stepthrough AI tools directory](https://ynteractive.com/content/ai-tools)
-  through its public API (dry run first), and follow an honest, free launch plan.
+  category, submit to the free [Stepthrough AI tools directory](https://ynteractive.com/content/ai-tools)
+  (submissions are checked before listing) through its public API (dry run first), and follow an honest, free launch plan.
 - **maker-launch-kit**: four skills for makers of any app (AI, SaaS, mobile, dev tools), backed by the free
-  [Stepthrough maker-resources API](https://ynteractive.com/tools) (no key): hand-checked, dated lists of launch
+  [Stepthrough maker-resources API](https://ynteractive.com/tools) (no key): checked and dated lists of launch
   directories, grants, cloud credits, perks, accelerators, communities, newsletters and awesome lists.
 
 ## maker-launch-kit skills
@@ -56,7 +101,7 @@ pay-for-badge directories.
 
 ## What happens after a submission
 
-Every submission is reviewed by a person. Stepthrough emails the contact address, usually within a day or two, and the
+Every submission is checked (site reachable, a real tool, not spam or a duplicate). Stepthrough emails the contact address, usually within a day or two, and the
 free listing goes live only after the maker replies. Submitting also adds the contact email to **Maker Notes**, a weekly
 email with tips for getting users and links; unsubscribe anytime. No badge, payment or GitHub star is ever required. Gambling,
 crypto and adult tools are not listed.

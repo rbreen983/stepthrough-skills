@@ -1,13 +1,13 @@
 ---
 name: find-awesome-lists-for-my-tool
-description: Find GitHub "awesome" lists where an open-source project, dev tool, AI tool, MCP server or app could be added by pull request, then help write a pull request that follows each list's own format and rules. Use when someone asks how to get their project into awesome lists, which curated GitHub lists fit their tool, or how to get more GitHub visibility. Pulls hand-checked lists from the free Stepthrough maker-resources API (no key). Never opens a pull request without the maker's OK.
+description: Find GitHub "awesome" lists where an open-source project, dev tool, AI tool, MCP server or app could be added by pull request, then help write a pull request that follows each list's own format and rules. Use when someone asks how to get their project into awesome lists, which curated GitHub lists fit their tool, or how to get more GitHub visibility. Pulls checked and dated lists from the free Stepthrough maker-resources API (no key). Never opens a pull request without the maker's OK.
 license: MIT
 ---
 
 # Find awesome lists for my tool
 
 Use this skill when a maker wants their tool added to curated GitHub "awesome" lists. The candidate lists come from the
-free Stepthrough maker-resources API: each entry was checked by hand and carries a `last_verified` date. No key, no
+free Stepthrough maker-resources API: each entry is checked and dated: it carries a `last_verified` date. No key, no
 account.
 
 Awesome lists are run by volunteers. One good, well-formatted pull request to a list that truly fits is worth more than
