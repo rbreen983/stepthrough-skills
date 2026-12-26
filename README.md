@@ -38,6 +38,12 @@ crypto and adult tools are not listed.
 
 ## Install
 
+### Any agent (skills CLI)
+
+```
+npx skills add rbreen983/stepthrough-skills
+```
+
 ### Claude Code (plugin)
 
 ```
