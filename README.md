@@ -15,7 +15,6 @@ The same checklist ships in every format agents read:
 | Cursor rule | [templates/cursor/promote-my-ai-tool.mdc](templates/cursor/promote-my-ai-tool.mdc) |
 | Windsurf rule | [templates/windsurf/promote-my-ai-tool.md](templates/windsurf/promote-my-ai-tool.md) |
 | n8n workflow | [n8n/submit-ai-tool-to-free-directory.json](n8n/submit-ai-tool-to-free-directory.json) |
-| Custom GPT (instructions + Actions schema) | [gpt/](gpt/) |
 
 ## What it does
 
@@ -33,8 +32,8 @@ pay-for-badge directories.
 ## What happens after a submission
 
 Every submission is reviewed by a person. Stepthrough emails the contact address, usually within a day or two, and the
-free listing goes live only after the maker replies. Makers who confirm also get **Maker Notes**, a weekly email with
-tips for getting users and links; unsubscribe anytime. No badge, payment or GitHub star is ever required. Gambling,
+free listing goes live only after the maker replies. Submitting also adds the contact email to **Maker Notes**, a weekly
+email with tips for getting users and links; unsubscribe anytime. No badge, payment or GitHub star is ever required. Gambling,
 crypto and adult tools are not listed.
 
 ## Install
@@ -70,10 +69,6 @@ Copy the `.mdc` file into `.cursor/rules/`, or the Windsurf file into `.windsurf
 
 Workflows > Import from File > `n8n/submit-ai-tool-to-free-directory.json`. It uses only a Form Trigger and HTTP
 Request nodes, with no credentials.
-
-### ChatGPT
-
-See [gpt/README.md](gpt/README.md) to build the GPT in a few minutes.
 
 ## The API
 

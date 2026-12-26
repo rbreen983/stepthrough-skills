@@ -5,7 +5,7 @@
       "id": "adf6e701-47d0-5412-9428-94ccb45dd5fe",
       "parameters": {
         "formTitle": "Submit your AI tool to the free Stepthrough AI tools directory",
-        "formDescription": "Free, hand-reviewed listing at ynteractive.com/content/ai-tools. Stepthrough emails the contact address to review the listing (usually within a day or two); it goes live after you reply. Makers who confirm also get Maker Notes, a weekly email for makers (unsubscribe anytime).",
+        "formDescription": "Free, hand-reviewed listing at ynteractive.com/content/ai-tools. Stepthrough emails the contact address to review the listing (usually within a day or two); it goes live after you reply. Submitting also adds the contact email to Maker Notes, a weekly email for makers (unsubscribe anytime).",
         "formFields": {
           "values": [
             {
@@ -282,7 +282,7 @@
     {
       "id": "aefeb368-70b4-5fe2-a8ab-00ee60b88d85",
       "parameters": {
-        "content": "## Submit your AI tool to a free directory\nFill in the form, and this workflow sends a **dry run** to the free Stepthrough AI tools directory API (no key, no account). If the dry run is valid it submits for real.\n\nEvery listing is reviewed by hand. Stepthrough emails the contact address; the listing goes live after you reply. Makers who confirm also get Maker Notes, a weekly email (unsubscribe anytime).\n\nAPI docs: https://ynteractive.com/content/ai-tools/submit-api",
+        "content": "## Submit your AI tool to a free directory\nFill in the form, and this workflow sends a **dry run** to the free Stepthrough AI tools directory API (no key, no account). If the dry run is valid it submits for real.\n\nEvery listing is reviewed by hand. Stepthrough emails the contact address; the listing goes live after you reply. Submitting also adds the contact email to Maker Notes, a weekly email (unsubscribe anytime).\n\nAPI docs: https://ynteractive.com/content/ai-tools/submit-api",
         "height": 300,
         "width": 420
       },
