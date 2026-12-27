@@ -2,11 +2,11 @@
   "mcpServers": {
     "stepthrough": {
       "type": "http",
-      "url": "https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp"
+      "url": "https://ynteractive.com/mcp"
     },
     "stepthrough-saas": {
       "type": "http",
-      "url": "https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/saas-mcp"
+      "url": "https://ynteractive.com/saas/mcp"
     }
   }
 }

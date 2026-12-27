@@ -1,11 +1,12 @@
 #!/usr/bin/env node
 // Stepthrough Makers Hub for Claude Desktop: a tiny stdio bridge to the free, remote Stepthrough MCP server
-// (Streamable HTTP, no key): https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp
+// (Streamable HTTP, no key): https://ynteractive.com/mcp
 // Each JSON-RPC message Claude sends on stdin is POSTed to that URL; each reply is written to stdout. No dependencies,
 // nothing stored on disk, no key or sign-in. Source: https://github.com/rbreen983/stepthrough-skills (MIT).
 'use strict';
-const URL_MAIN = process.env.STEPTHROUGH_MCP_URL || 'https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp';
-// accept-encoding identity: the server's gzip + chunked replies trip Node's fetch (HTTPParserError), so ask for plain bodies.
+const URL_MAIN = process.env.STEPTHROUGH_MCP_URL || 'https://ynteractive.com/mcp';
+// accept-encoding identity: plain bodies (the old supabase.co URL needed it: its gzip + chunked replies tripped Node's fetch;
+// the ynteractive.com/mcp proxy does not, but plain bodies stay the safe default).
 let session = null;
 let queue = Promise.resolve();
 

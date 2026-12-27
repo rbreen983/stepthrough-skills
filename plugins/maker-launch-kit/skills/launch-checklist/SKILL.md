@@ -39,7 +39,7 @@ listing), `accepts_api=true` (places that take API, MCP or pull-request submissi
 `type=awesome-lists`.
 
 Using MCP instead? Call `find_maker_resources` (or `find_launch_directories`) on
-`https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp` (Streamable HTTP, no key).
+`https://ynteractive.com/mcp` (Streamable HTTP, no key).
 
 Launch directories come back ordered for fit: places for the app type alternate with general launch sites, and within
 each, free places with a verified dofollow link come first, then other dofollow places, then Ahrefs DR. Entries run by

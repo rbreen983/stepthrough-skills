@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "stepthrough-makers-hub",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Everything Stepthrough offers app makers in one free install (no key): submit an AI tool or SaaS to the free Stepthrough directories (submissions are checked before listing), a maker playbook, a dated launch-week plan, all 11 checked and dated maker lists (launch directories, grants, credits, perks, accelerators, hackathons, newsletters, communities, awesome lists, marketplaces, events), listing copy, llms.txt, an AI-visibility check, alternatives, directory stats and free lessons. Two remote MCP servers, six skills and eleven slash commands. Full results come by email with an optional Maker Notes opt-in.",
   "author": {
     "name": "Robert Breen",

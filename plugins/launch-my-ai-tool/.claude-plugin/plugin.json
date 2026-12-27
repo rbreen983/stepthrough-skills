@@ -1,6 +1,6 @@
 {
   "name": "launch-my-ai-tool",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Free launch checklist for an AI tool: clear one-liner, category, free submission to the Stepthrough AI tools directory (dry run first), and honest launch tips.",
   "author": { "name": "Robert Breen", "email": "rbreen@ynteractive.com" },
   "homepage": "https://github.com/rbreen983/stepthrough-skills",

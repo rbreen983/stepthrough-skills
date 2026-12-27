@@ -15,8 +15,8 @@ One Claude Code plugin with everything Stepthrough offers makers. Page: [ynterac
 
 | Server | URL | Tools |
 | --- | --- | --- |
-| `stepthrough` | `https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp` | `submit_tool`, `check_status`, `list_categories`, `find_launch_directories`, `find_maker_resources`, `plan_launch_week`, `find_alternatives`, `generate_listing_copy`, `generate_llms_txt`, `ai_tools_stats` |
-| `stepthrough-saas` | `https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/saas-mcp` | `submit_saas`, `check_status`, `list_categories` |
+| `stepthrough` | `https://ynteractive.com/mcp` | `submit_tool`, `check_status`, `list_categories`, `find_launch_directories`, `find_maker_resources`, `plan_launch_week`, `find_alternatives`, `generate_listing_copy`, `generate_llms_txt`, `ai_tools_stats` |
+| `stepthrough-saas` | `https://ynteractive.com/saas/mcp` | `submit_saas`, `check_status`, `list_categories` |
 
 **Eleven slash commands** (also available as `/stepthrough-makers-hub:<name>`):
 
@@ -53,8 +53,8 @@ one or the other.
   and open it (or drag it onto Settings > Extensions). It is a small stdio bridge to the `stepthrough` server with no
   dependencies; source in [`mcpb/stepthrough-makers-hub`](mcpb/stepthrough-makers-hub). Needs Node 18+ (Claude Desktop ships one).
 - **Cursor, Windsurf, VS Code, Codex and other MCP clients:** add a remote (HTTP) MCP server with the URLs above, for
-  example in `.cursor/mcp.json`: `{"mcpServers":{"stepthrough":{"url":"https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp"}}}`.
-- **Claude Code without the plugin:** `claude mcp add --transport http stepthrough https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp`
+  example in `.cursor/mcp.json`: `{"mcpServers":{"stepthrough":{"url":"https://ynteractive.com/mcp"}}}`.
+- **Claude Code without the plugin:** `claude mcp add --transport http stepthrough https://ynteractive.com/mcp`
 
 ## The smaller plugins
 

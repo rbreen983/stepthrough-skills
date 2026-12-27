@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "stepthrough-makers-hub",
   "display_name": "Stepthrough Makers Hub",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Free tools for app makers: submit your AI tool, plan a launch week, find where to list, grants, credits and awesome lists, listing copy and llms.txt.",
   "long_description": "Connects Claude Desktop to the free Stepthrough MCP server (no key, no account). Submit an AI tool to the free Stepthrough AI tools directory (dry run first; submissions are checked before listing), check listing status, get a dated launch-week plan, search 11 checked and dated maker lists (launch directories with Ahrefs DR and link type, grants, cloud credits, perks, accelerators, hackathons, newsletters and podcasts, communities, GitHub awesome lists, integration marketplaces, events), find alternatives to any tool, generate listing copy and an llms.txt, and get citable directory stats. Tools that email a full result ask for an email; that also adds the address to Maker Notes, a free weekly email for makers (unsubscribe anytime; newsletter_opt_in false sends it once). This extension is a small stdio bridge with no dependencies; it stores nothing on disk.",
   "author": {

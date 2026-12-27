@@ -101,7 +101,7 @@ Field notes:
 - Leave `newsletter_opt_in` out unless the maker asks for it themselves.
 - No `curl`? Use any HTTP tool. Full spec: https://ynteractive.com/openapi.json.
   MCP server (tools `submit_tool`, `check_status`, `list_categories`):
-  `https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp`.
+  `https://ynteractive.com/mcp`.
 - To check later, use the MCP tool `check_status` with the tool's website (add the email used to submit to see the review status).
 - Stepthrough does not list gambling, crypto or adult tools.
 

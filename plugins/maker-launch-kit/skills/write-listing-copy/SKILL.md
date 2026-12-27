@@ -37,7 +37,7 @@ curl -s -X POST https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/listing-co
 ```
 
 Add `"description"` (up to 300 characters) when the homepage is thin. Using MCP instead? Call `generate_listing_copy`
-on `https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp` (Streamable HTTP, no key) with the same fields.
+on `https://ynteractive.com/mcp` (Streamable HTTP, no key) with the same fields.
 
 The answer has the `one_liner` (max 60 characters) and `short_description` (max 160). The full pack goes to the email.
 If `ok` is false, show the error and stop. Limits: 5 runs per IP an hour and 4 per email a day; only public sites.

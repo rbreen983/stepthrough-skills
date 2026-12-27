@@ -53,7 +53,7 @@ Useful query parameters:
 | `limit` | 1 to 25, default 10 |
 
 Using MCP instead? The same data is the `find_maker_resources` tool on
-`https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp` (Streamable HTTP, no key).
+`https://ynteractive.com/mcp` (Streamable HTTP, no key).
 
 Each result has `name`, `submit_url`, `summary`, `price` (the amount or value as the program states it),
 `deadline_label` ("rolling / check site" when no date is posted), `region`, `eligibility` and `last_verified`.

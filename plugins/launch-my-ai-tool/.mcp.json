@@ -2,7 +2,7 @@
   "mcpServers": {
     "stepthrough": {
       "type": "http",
-      "url": "https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp"
+      "url": "https://ynteractive.com/mcp"
     }
   }
 }

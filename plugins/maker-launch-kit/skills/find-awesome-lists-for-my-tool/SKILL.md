@@ -27,7 +27,7 @@ curl -s "https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/list-maker-resour
 ```
 
 Add `q=` to narrow it (for example `q=mcp`, `q=self-hosted`, `q=python`). Using MCP instead? Call
-`find_maker_resources` with `type: "awesome-lists"` on `https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp`.
+`find_maker_resources` with `type: "awesome-lists"` on `https://ynteractive.com/mcp`.
 
 Each result has `name`, `url` and `submit_url` (the repo), `summary`, `stars` (when known), `eligibility` and
 `last_verified`.

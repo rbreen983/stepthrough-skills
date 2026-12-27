@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Free plugins from Stepthrough (ynteractive.com) for app makers: the Makers Hub (everything in one install), listing an AI tool, launch checklists, grants and credits, and awesome lists.",
-    "version": "1.4.0"
+    "version": "1.5.0"
   },
   "plugins": [
     {
       "name": "stepthrough-makers-hub",
       "source": "./plugins/stepthrough-makers-hub",
       "description": "Everything Stepthrough offers app makers in one free install (no key): submit an AI tool or SaaS to the free Stepthrough directories (submissions are checked before listing), a maker playbook, a dated launch-week plan, all 11 checked and dated maker lists (launch directories, grants, credits, perks, accelerators, hackathons, newsletters, communities, awesome lists, marketplaces, events), listing copy, llms.txt, an AI-visibility check, alternatives, directory stats and free lessons. Two remote MCP servers, six skills and eleven slash commands. Full results come by email with an optional Maker Notes opt-in.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": {
         "name": "Robert Breen"
       },
@@ -38,7 +38,7 @@
       "name": "launch-my-ai-tool",
       "source": "./plugins/launch-my-ai-tool",
       "description": "Free launch checklist for an AI tool: write a clear one-liner, pick a category, submit to the free Stepthrough AI tools directory (submissions are checked before listing) via its public API (dry run first), plus honest launch tips.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "Robert Breen"
       },
@@ -59,7 +59,7 @@
       "name": "maker-launch-kit",
       "source": "./plugins/maker-launch-kit",
       "description": "Free, checked and dated lists for makers of any app from the Stepthrough maker-resources API (no key): a launch checklist (where to submit, communities, newsletters and podcasts), startup grants and cloud credits, perks and accelerators, GitHub awesome lists that fit your tool, and listing copy written from your homepage.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "Robert Breen"
       },
