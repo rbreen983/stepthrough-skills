@@ -48,8 +48,10 @@ one or the other.
 ### Other clients
 
 - **Claude Desktop / Claude.ai:** Settings > Connectors > Add custom connector, and paste the `stepthrough` URL above
-  (and the `stepthrough-saas` URL if you want SaaS submissions). Or install the one-click `stepthrough.mcpb` extension
-  from [Releases](https://github.com/rbreen983/stepthrough-skills/releases), if one is attached.
+  (and the `stepthrough-saas` URL if you want SaaS submissions). Or install the one-click extension: download
+  [`stepthrough-makers-hub.mcpb`](https://github.com/rbreen983/stepthrough-skills/releases/latest/download/stepthrough-makers-hub.mcpb)
+  and open it (or drag it onto Settings > Extensions). It is a small stdio bridge to the `stepthrough` server with no
+  dependencies; source in [`mcpb/stepthrough-makers-hub`](mcpb/stepthrough-makers-hub). Needs Node 18+ (Claude Desktop ships one).
 - **Cursor, Windsurf, VS Code, Codex and other MCP clients:** add a remote (HTTP) MCP server with the URLs above, for
   example in `.cursor/mcp.json`: `{"mcpServers":{"stepthrough":{"url":"https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp"}}}`.
 - **Claude Code without the plugin:** `claude mcp add --transport http stepthrough https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp`

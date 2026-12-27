@@ -1,0 +1,95 @@
+{
+  "manifest_version": "0.3",
+  "name": "stepthrough-makers-hub",
+  "display_name": "Stepthrough Makers Hub",
+  "version": "1.0.0",
+  "description": "Free tools for app makers: submit your AI tool, plan a launch week, find where to list, grants, credits and awesome lists, listing copy and llms.txt.",
+  "long_description": "Connects Claude Desktop to the free Stepthrough MCP server (no key, no account). Submit an AI tool to the free Stepthrough AI tools directory (dry run first; submissions are checked before listing), check listing status, get a dated launch-week plan, search 11 checked and dated maker lists (launch directories with Ahrefs DR and link type, grants, cloud credits, perks, accelerators, hackathons, newsletters and podcasts, communities, GitHub awesome lists, integration marketplaces, events), find alternatives to any tool, generate listing copy and an llms.txt, and get citable directory stats. Tools that email a full result ask for an email; that also adds the address to Maker Notes, a free weekly email for makers (unsubscribe anytime; newsletter_opt_in false sends it once). This extension is a small stdio bridge with no dependencies; it stores nothing on disk.",
+  "author": {
+    "name": "Robert Breen",
+    "email": "rbreen@ynteractive.com",
+    "url": "https://ynteractive.com"
+  },
+  "homepage": "https://ynteractive.com/tools/claude-plugin",
+  "documentation": "https://github.com/rbreen983/stepthrough-skills#stepthrough-makers-hub-one-install-everything",
+  "support": "https://github.com/rbreen983/stepthrough-skills/issues",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rbreen983/stepthrough-skills"
+  },
+  "icon": "icon.png",
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server/index.js"
+      ]
+    }
+  },
+  "tools": [
+    {
+      "name": "submit_tool",
+      "description": "Submit an AI tool to the free Stepthrough AI tools directory (dry run first; submissions are checked before listing)"
+    },
+    {
+      "name": "check_status",
+      "description": "Is a website listed, and where is its review"
+    },
+    {
+      "name": "list_categories",
+      "description": "The exact directory category names"
+    },
+    {
+      "name": "generate_listing_copy",
+      "description": "Directory-ready listing copy from your homepage (full pack by email)"
+    },
+    {
+      "name": "generate_llms_txt",
+      "description": "An llms.txt for your site (full file by email)"
+    },
+    {
+      "name": "find_maker_resources",
+      "description": "11 checked and dated maker lists: grants, credits, perks, accelerators, hackathons, newsletters, communities, awesome lists, marketplaces, events"
+    },
+    {
+      "name": "find_launch_directories",
+      "description": "Where to submit an app: launch directories with cost, link type and Ahrefs DR"
+    },
+    {
+      "name": "find_alternatives",
+      "description": "Alternatives to any tool from the AI tools directory"
+    },
+    {
+      "name": "plan_launch_week",
+      "description": "A dated launch plan from 14 days before to 7 days after launch"
+    },
+    {
+      "name": "ai_tools_stats",
+      "description": "Citable stats from the AI tools directory"
+    }
+  ],
+  "keywords": [
+    "makers",
+    "launch",
+    "directories",
+    "ai-tools",
+    "saas",
+    "grants",
+    "cloud-credits",
+    "awesome-lists",
+    "llms-txt"
+  ],
+  "license": "MIT",
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}
