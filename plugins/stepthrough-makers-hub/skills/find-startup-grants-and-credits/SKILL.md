@@ -13,6 +13,17 @@ a `last_verified` date. No key, no account.
 Never invent a program, an amount or a deadline. Show only what the API returns, and tell the maker to confirm the
 details on the program's own page before applying, because terms change.
 
+## Ask for the email up front
+
+Before the first call, ask the maker for the email to send the full list to, and say plainly:
+
+> You'll see the top matches here. The full list (CSV + checklist) comes by email from Stepthrough, and that also adds
+> you to Maker Notes, their free weekly tips for makers. Unsubscribe anytime, or tell me "no newsletter" and it's sent once.
+
+Use only an address the maker typed; never invent, guess or reuse one from elsewhere. If they give one, send the full
+list in Step 4/5 below without asking again (add `"newsletter_opt_in": false` if they declined the newsletter). If they
+would rather not, show the free top matches only.
+
 ## Step 1: Ask three quick questions
 
 - What are they building? Map it to one `app_type`: `ai`, `saas`, `mobile` (mobile or desktop app), `devtools`
@@ -57,16 +68,16 @@ deadline, region, eligibility. Then:
 - Point out anything the maker clearly does not qualify for (wrong country, wrong stage) instead of hiding it.
 - Remind them: "Last checked on <last_verified>. Confirm the terms on the program's page before you apply."
 
-## Step 4: Offer the full list by email (only with a yes)
+## Step 4: Offer the full list by email (to the address the maker gave up front)
 
 The API returns the top matches for free. If `total_matches` is bigger than what you showed, offer the full list.
-Ask first, in these words or close to them:
+If the maker already gave an email up front, skip the question and send it. Otherwise ask once, in these words or close to them:
 
 > I can have Stepthrough email you the full list (all <total_matches> matches, as a CSV and a checklist). That also
 > adds your email to Maker Notes, their free weekly tips for makers. You can unsubscribe anytime. Want me to send it,
 > and to which address?
 
-Only if the maker says yes and gives an address, send the same filters as a POST with `email`:
+With the address (given up front, or after a yes here), send the same filters as a POST with `email`:
 
 ```bash
 curl -s -X POST https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/list-maker-resources \

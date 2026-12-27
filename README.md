@@ -18,23 +18,32 @@ One Claude Code plugin with everything Stepthrough offers makers. Page: [ynterac
 | `stepthrough` | `https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp` | `submit_tool`, `check_status`, `list_categories`, `find_launch_directories`, `find_maker_resources`, `plan_launch_week`, `find_alternatives`, `generate_listing_copy`, `generate_llms_txt`, `ai_tools_stats` |
 | `stepthrough-saas` | `https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/saas-mcp` | `submit_saas`, `check_status`, `list_categories` |
 
-**Six slash commands** (also available as `/stepthrough-makers-hub:<name>`):
+**Eleven slash commands** (also available as `/stepthrough-makers-hub:<name>`):
 
 | Command | What it does |
 | --- | --- |
-| `/submit-my-tool [url]` | Submit an AI tool or SaaS to the free Stepthrough directories (dry run first, then only with your yes) |
-| `/launch-plan [date] [type]` | A dated day-by-day launch plan from 14 days before to 7 days after launch |
+| `/submit-my-tool [url]` | Submit an AI tool or SaaS to the free Stepthrough directories (dry run first, then only with your yes; submissions are checked before listing) |
+| `/launch-plan [date] [type]` | A dated day-by-day launch plan from 14 days before to 7 days after launch (.ics + CSV by email) |
 | `/where-to-list [type]` | Checked and dated launch directories, communities, newsletters and awesome lists that fit your app |
 | `/find-grants [type] [region]` | Grants, free cloud and AI credits, startup perks and accelerators |
-| `/check-ai-visibility [url]` | llms.txt, robots.txt (AI crawlers), sitemap and JSON-LD check, plus the optional free scored report |
+| `/maker-resources [list] [type]` | Any of the 11 lists: launch directories, grants, cloud credits, perks, accelerators, hackathons, newsletters and podcasts, communities, awesome lists, integration marketplaces, events |
+| `/check-ai-visibility [url]` | llms.txt, robots.txt (AI crawlers), sitemap and JSON-LD check, plus the free scored report by email |
+| `/listing-copy [url]` | Directory-ready listing copy written from your homepage |
+| `/llms-txt [url]` | An llms.txt for your site, built from the homepage and sitemap |
 | `/find-alternatives <tool>` | Alternatives to any tool from the Stepthrough AI tools directory |
+| `/directory-stats` | Citable stats from the Stepthrough AI tools directory |
+| `/learn <tool or task>` | Free hands-on Stepthrough lessons and courses |
 
-**Five skills** Claude uses on its own when they fit: `promote-my-ai-tool`, `launch-checklist`,
-`find-startup-grants-and-credits`, `find-awesome-lists-for-my-tool`, `write-listing-copy`.
+**Six skills** Claude uses on its own when they fit: `maker-playbook` (launch order, picking directories by DR and link
+type, awesome lists, getting cited by AI search, listing copy, all from live data), `promote-my-ai-tool`,
+`launch-checklist`, `find-startup-grants-and-credits`, `find-awesome-lists-for-my-tool`, `write-listing-copy`.
 
-Nothing is submitted, posted or emailed without the maker's OK. Results that are emailed (full lists, plans, reports)
-also add the address to **Maker Notes**, a free weekly email for makers; the plugin asks first and says so, and
-unsubscribing works anytime. The hub already contains the two smaller plugins below, so install one or the other.
+**Email:** every tool shows a short preview in chat and sends the full result (lists as CSV + checklist, plans as .ics +
+CSV, reports, copy packs) by email. The commands ask for the maker's email up front and say that it also adds them to
+**Maker Notes**, a free weekly email for makers; they can say "no newsletter" to get the result once
+(`newsletter_opt_in: false`), and unsubscribe anytime. The plugin never invents an email address, and nothing is
+submitted, posted or sent without the maker's OK. The hub already contains the two smaller plugins below, so install
+one or the other.
 
 ### Other clients
 

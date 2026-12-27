@@ -12,5 +12,5 @@ submit by API. Then 3 to 5 communities (with their self-promotion rules) and a f
 tools. Say that entries carry a `last_verified` date and terms can change, and mark any entry that is Stepthrough's own
 (`ours: true`). If it is open source or a dev tool, offer the `find-awesome-lists-for-my-tool` skill too.
 
-Only offer the full list by email after asking, and say it adds the address to Maker Notes (free weekly tips,
-unsubscribe anytime). Never submit anywhere for me without my OK on each one.
+Ask up front for the email to send the full list (CSV + checklist) to, and say: "You'll get a short preview here; the full list (CSV + checklist) comes by email from Stepthrough, which also adds you to Maker Notes, their free weekly tips. Unsubscribe anytime, or say no newsletter and it's sent once." Use only an address I typed; never invent one. If I decline, show the preview only. Pass `email` (and `newsletter_opt_in: false` if I declined)
+to the same call. Never submit anywhere for me without my OK on each one.

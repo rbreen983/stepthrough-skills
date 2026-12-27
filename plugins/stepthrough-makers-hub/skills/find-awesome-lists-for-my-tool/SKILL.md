@@ -13,6 +13,17 @@ account.
 Awesome lists are run by volunteers. One good, well-formatted pull request to a list that truly fits is worth more than
 twenty to lists that do not. Never open a pull request, star a repo or comment for the maker without their OK.
 
+## Ask for the email up front
+
+Before the first call, ask the maker for the email to send the full list to, and say plainly:
+
+> You'll see the top matches here. The full list (CSV + checklist) comes by email from Stepthrough, and that also adds
+> you to Maker Notes, their free weekly tips for makers. Unsubscribe anytime, or tell me "no newsletter" and it's sent once.
+
+Use only an address the maker typed; never invent, guess or reuse one from elsewhere. If they give one, send the full
+list in Step 4/5 below without asking again (add `"newsletter_opt_in": false` if they declined the newsletter). If they
+would rather not, show the free top matches only.
+
 ## Step 1: Collect the basics
 
 - Tool name, link (repo or website) and one plain sentence on what it does.
@@ -56,15 +67,15 @@ For each list the maker picks:
 
 Show the maker each draft and open it only after they say yes, from their own GitHub account.
 
-## Step 5: Offer the full list by email (only with a yes)
+## Step 5: Offer the full list by email (to the address the maker gave up front)
 
-If `total_matches` is bigger than what you showed, ask first:
+If the maker already gave an email up front, skip the question and send it. If they skipped it and `total_matches` is bigger than what you showed, ask once:
 
 > I can have Stepthrough email you the full list (all <total_matches> matches, as a CSV and a checklist). That also
 > adds your email to Maker Notes, their free weekly tips for makers. You can unsubscribe anytime. Want me to send it,
 > and to which address?
 
-Only with a yes and an address the maker gave you:
+With the address the maker gave (up front or after this question):
 
 ```bash
 curl -s -X POST https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/list-maker-resources \
